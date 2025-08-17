@@ -1,24 +1,10 @@
 # Wooden Harpoon
 
-![Wooden Harpoon](../images/wooden_harpoon.png)
-
 The Wooden Harpoon is a primitive fishing tool that enables a unique fishing minigame, providing an alternative to the standard fishing rod.
 
 ## Overview
 
 Unlike traditional fishing rods, the Wooden Harpoon is used in a timing-based minigame that simulates spear fishing, an ancient technique for catching fish in shallow waters.
-
-## Crafting
-
-```
-  S
- S
-P 
-```
-
-Where:
-- S = Stick
-- P = Plant Cordage
 
 ## Properties
 

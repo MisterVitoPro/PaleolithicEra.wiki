@@ -1,7 +1,5 @@
 # Hide Dryer
 
-![Hide Dryer](../images/hide_dryer.png)
-
 The Hide Dryer is an essential crafting station that transforms raw animal hides into usable materials for crafting clothing and tools.
 
 ## Overview
@@ -14,19 +12,6 @@ After hunting animals like boars, you'll obtain rawhide which needs to be proces
 - Works over time without requiring fuel
 - Can process multiple hides simultaneously
 - Custom textures showing the drying process
-
-## Crafting Recipe
-
-```
-S   S
-S C S
-L L L
-```
-
-Where:
-- S = Stick
-- C = Plant Cordage
-- L = Log (any type)
 
 ## Usage
 

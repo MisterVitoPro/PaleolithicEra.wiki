@@ -3,7 +3,6 @@
 * [Home](Home)
 
 ### Getting Started
-* [Early Shelter](Early-Shelter)
 * [Crafting Overview](Crafting-Overview)
 * [Recipes](Recipes)
 
@@ -11,7 +10,6 @@
 * [Stations Overview](Stations-Overview)
 * [Knapping Station](Knapping-Station)
 * [Crude Campfire](Crude-Campfire)
-* [Crude Bed](Crude-Bed)
 * [Hide Dryer](Hide-Dryer)
 
 ### Tools & Weapons

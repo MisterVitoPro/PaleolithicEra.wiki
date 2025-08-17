@@ -1,7 +1,5 @@
 # Boar
 
-![Boar](../images/boar.png)
-
 The Boar is a wild animal that provides an early-game source of meat and hide. More dangerous than domestic pigs, boars require careful hunting strategies.
 
 ## Behavior

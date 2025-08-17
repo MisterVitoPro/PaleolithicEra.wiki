@@ -8,19 +8,6 @@ The Bone Knife is one of the most basic tools in the Paleolithic Era mod, servin
 
 Crafted from readily available materials, the Bone Knife is typically the first specialized tool players will create. Despite its low durability, it's essential for harvesting certain resources and processing animal products.
 
-## Crafting
-
-```
-B
-S
-P
-```
-
-Where:
-- B = Bone Shard
-- S = Stick
-- P = Plant Cordage
-
 ## Properties
 
 - **Durability**: Very low (15 uses)

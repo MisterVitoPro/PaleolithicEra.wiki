@@ -4,9 +4,7 @@ The Paleolithic Era mod introduces new animal species that enhance the early-gam
 
 ## Available Animals
 
-### [Boar](./Boar.md)
-
-![Boar](../images/boar.png)
+### [Boar](Boar)
 
 A wild relative of pigs that roams forests and plains, providing an early source of meat and hide.
 

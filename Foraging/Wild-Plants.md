@@ -10,8 +10,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 
 ### Elderberries
 
-![Elderberries](../images/elderberry.png)
-
 - **Location**: Forest biomes
 - **Growth Stages**: 3 stages
 - **Properties when Raw**:
@@ -25,8 +23,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 
 ### Yarrow
 
-![Yarrow](../images/yarrow.png)
-
 - **Location**: Plains, meadows
 - **Growth Stages**: 3 stages
 - **Properties**:
@@ -36,8 +32,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 - **Uses**: Healing, primitive medicine
 
 ### Chamomile
-
-![Chamomile](../images/chamomile.png)
 
 - **Location**: Plains, meadows
 - **Growth Stages**: 3 stages
@@ -49,8 +43,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 
 ### Willow Bark
 
-![Willow Bark](../images/willow_bark.png)
-
 - **Location**: Near water, swamps
 - **Growth Stages**: Not grown (harvested from trees)
 - **Properties**:
@@ -60,8 +52,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 - **Uses**: Protection, medicine
 
 ### Wild Garlic
-
-![Wild Garlic](../images/wild_garlic.png)
 
 - **Location**: Forest edges
 - **Growth Stages**: 3 stages
@@ -73,8 +63,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 
 ### Wild Mint
 
-![Wild Mint](../images/wild_mint.png)
-
 - **Location**: Near water sources
 - **Growth Stages**: 3 stages
 - **Properties**:
@@ -84,8 +72,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 - **Uses**: Movement boost
 
 ### Ephedra
-
-![Ephedra](../images/ephedra.png)
 
 - **Location**: Dry biomes
 - **Growth Stages**: 3 stages
@@ -97,8 +83,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 
 ### Sagebrush
 
-![Sagebrush](../images/sagebrush.png)
-
 - **Location**: Dry biomes
 - **Growth Stages**: 3 stages
 - **Properties**:
@@ -108,8 +92,6 @@ Wild plants grow throughout the world and progress through growth stages before 
 - **Uses**: Protective effects
 
 ### Wild Ginger
-
-![Wild Ginger](../images/wild_ginger.png)
 
 - **Location**: Jungle edges
 - **Growth Stages**: 3 stages

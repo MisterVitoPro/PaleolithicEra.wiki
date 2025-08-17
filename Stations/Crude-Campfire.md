@@ -1,7 +1,5 @@
 # Crude Campfire
 
-![Crude Campfire](../images/crude_campfire.png)
-
 The Crude Campfire is a primitive heat source that provides light, warmth, and cooking capabilities in the early game.
 
 ## Overview
@@ -14,19 +12,6 @@ Before you can create a normal Minecraft campfire, the Crude Campfire serves as 
 - Cooks food items placed on it
 - Can be extinguished and relit
 - Made from readily available early-game materials
-
-## Crafting Recipe
-
-```
-    S
-S L S
-R R R
-```
-
-Where:
-- S = Stick
-- L = Logs (any type)
-- R = Rock Chunk
 
 ## Usage
 

@@ -14,25 +14,25 @@ Tools in the Paleolithic Era mod follow a natural progression:
 
 ### Cutting Tools
 
-- [Bone Knife](./Bone-Knife.md) - Basic cutting tool for harvesting fiber and processing meat
-- [Flint Knife](./Flint-Knife.md) - Improved cutting tool with better durability
+- [Bone Knife](Bone-Knife) - Basic cutting tool for harvesting fiber and processing meat
+- [Flint Knife](Flint-Knife) - Improved cutting tool with better durability
 
 ### Chopping Tools
 
-- [Flint Axe](./Flint-Axe.md) - Early-game axe for harvesting wood
+- [Flint Axe](Flint-Axe) - Early-game axe for harvesting wood
 
 ### Hunting Weapons
 
-- [Wooden Spear](./Wooden-Spear.md) - Basic hunting tool that can be thrown
-- [Bone Spear](./Bone-Spear.md) - Improved spear with better damage
+- [Wooden Spear](Wooden-Spear) - Basic hunting tool that can be thrown
+- [Bone Spear](Bone-Spear) - Improved spear with better damage
 
 ### Fishing Tools
 
-- [Wooden Harpoon](./Wooden-Harpoon.md) - Used for a fishing minigame on still water
+- [Wooden Harpoon](Wooden-Harpoon) - Used for a fishing minigame on still water
 
 ### Fire Making
 
-- [Fire Drill](./Fire-Drill.md) - Used to light fires before flint and steel is available
+- [Fire Drill](Fire-Drill) - Used to light fires before flint and steel is available
 
 ## Tool Components
 

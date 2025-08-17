@@ -55,7 +55,3 @@ The mod introduces a more primitive fire-starting method:
 
 1. **Fire Drill**: Used to create fire before flint and steel is available
 2. **Crude Campfire**: The basic cooking and light source
-
-## Crafting Recipes
-
-For detailed crafting recipes, see the [Recipes](./Recipes.md) page, which includes all custom crafting patterns introduced by the mod.

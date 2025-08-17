@@ -1,25 +1,10 @@
 # Fire Drill
 
-![Fire Drill](../images/fire_drill.png)
-
 The Fire Drill is a primitive fire-starting tool used before flint and steel becomes available. It represents the ancient technique of creating fire through friction.
 
 ## Overview
 
 In the early stages of the game, you won't have access to flint and steel for starting fires. The Fire Drill serves as your primary method for lighting campfires, torches, and other flammable blocks.
-
-## Crafting
-
-```
-    S
-    S
-P F P
-```
-
-Where:
-- S = Stick
-- P = Plant Fiber
-- F = Flint
 
 ## Usage
 

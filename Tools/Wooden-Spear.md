@@ -1,24 +1,10 @@
 # Wooden Spear
 
-![Wooden Spear](../images/wooden_spear.png)
-
 The Wooden Spear is a primitive hunting weapon that can be used for both melee combat and as a throwable projectile.
 
 ## Overview
 
 The Wooden Spear represents one of humanity's earliest hunting tools, providing both reach in melee combat and the ability to strike from a distance when thrown. It's typically the first weapon you'll craft beyond basic punching.
-
-## Crafting
-
-```
-  S
- S 
-P  
-```
-
-Where:
-- S = Stick
-- P = Plant Cordage
 
 ## Properties
 

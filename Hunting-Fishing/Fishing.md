@@ -4,11 +4,11 @@ The Paleolithic Era mod introduces primitive fishing methods that predate the fi
 
 ## Harpoon Fishing
 
-The primary fishing method in the early game is harpoon fishing, using a [Wooden Harpoon](../Tools/Wooden-Harpoon.md) to spear fish in shallow waters.
+The primary fishing method in the early game is harpoon fishing, using a [Wooden Harpoon](Wooden-Harpoon) to spear fish in shallow waters.
 
 ### Requirements
 
-- A [Wooden Harpoon](../Tools/Wooden-Harpoon.md) tool
+- A [Wooden Harpoon](Wooden-Harpoon) tool
 - A 3×3 area of still water (not flowing)
 - Direct line of sight to the water
 

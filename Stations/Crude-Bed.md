@@ -1,7 +1,5 @@
 # Crude Bed
 
-![Crude Bed](../images/crude_bed.png)
-
 The Crude Bed is a primitive sleeping surface that allows players to skip the night before obtaining wool for a regular bed.
 
 ## Overview
@@ -14,17 +12,6 @@ Made from sticks and animal hide, the Crude Bed serves as an early-game alternat
 - Does not set spawn point (unlike regular beds)
 - Can be placed without requiring wool
 - Visually distinct primitive design
-
-## Crafting Recipe
-
-```
-H H H
-S S S
-```
-
-Where:
-- H = Dry Hide
-- S = Stick
 
 ## Usage
 

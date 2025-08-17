@@ -1,25 +1,10 @@
 # Flint Knife
 
-![Flint Knife](../images/flint_knife.png)
-
 The Flint Knife is an improved cutting tool that serves as an upgrade to the Bone Knife, offering better durability and efficiency.
 
 ## Overview
 
 Flint Knives are essential multi-purpose tools in the early game, used for harvesting specific resources, processing animal products, and as backup weapons. They represent a significant technological advancement over bone tools.
-
-## Crafting
-
-```
-F
-S
-P
-```
-
-Where:
-- F = Flint Biface (created at the Knapping Station)
-- S = Stick
-- P = Plant Cordage
 
 ## Properties
 

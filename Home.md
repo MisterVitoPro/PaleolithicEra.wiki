@@ -19,7 +19,6 @@ To begin your Stone Age journey:
 
 - [Wild Plants & Herbs](Wild-Plants) with medicinal effects
 - [Primitive Tools](Primitive-Tools) made from bone, flint and wood
-- [Early Shelter](Early-Shelter) options for survival
 - [Hunting](Hunting) and [Fishing](Fishing) mechanics
 - [Crafting](Crafting-Overview) systems focused on realistic progression
 
@@ -30,4 +29,3 @@ To begin your Stone Age journey:
 - [Wild Plants & Food](Wild-Plants)
 - [Animals](Animals-Overview)
 - [Advancements](Advancements)
-- [Crafting Recipes](Recipes)

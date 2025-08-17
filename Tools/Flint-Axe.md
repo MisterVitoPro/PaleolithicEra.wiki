@@ -1,24 +1,10 @@
 # Flint Axe
 
-![Flint Axe](../images/flint_axe.png)
-
 The Flint Axe is a primitive chopping tool that serves as an early-game alternative to the stone axe, with unique properties and crafting requirements.
 
 ## Overview
 
 The Flint Axe represents an important technological step in your primitive tool progression. It's more effective than punching trees by hand but not as efficient as vanilla stone or iron axes.
-
-## Crafting
-
-```
- FF
- FS
-S  
-```
-
-Where:
-- F = Flint Biface (created at the Knapping Station)
-- S = Stick
 
 ## Properties
 

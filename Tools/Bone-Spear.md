@@ -1,25 +1,10 @@
 # Bone Spear
 
-![Bone Spear](../images/bone_spear.png)
-
 The Bone Spear is an upgraded version of the Wooden Spear, featuring a sharpened bone tip that provides better damage and durability.
 
 ## Overview
 
 The Bone Spear represents a technological advancement over the basic Wooden Spear, using processed bone to create a more effective hunting and combat weapon. Like its wooden counterpart, it can be used in both melee and as a throwable projectile.
-
-## Crafting
-
-```
-  B
- S 
-P  
-```
-
-Where:
-- B = Bone Shard
-- S = Stick
-- P = Plant Cordage
 
 ## Properties
 
