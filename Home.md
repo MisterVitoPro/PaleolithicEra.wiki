@@ -11,23 +11,23 @@ Paleolithic Era is a Fabric mod that transforms Minecraft's opening hours into a
 To begin your Stone Age journey:
 
 1. Gather basic resources: sticks, rocks, plant fibers
-2. Create a [Knapping Station](./Stations/Knapping-Station.md) for crafting tools
-3. Craft a [Fire Drill](./Tools/Fire-Drill.md) to light a [Crude Campfire](./Stations/Crude-Campfire.md)
+2. Create a [Knapping Station](Knapping-Station) for crafting tools
+3. Craft a [Fire Drill](Fire-Drill) to light a [Crude Campfire](Crude-Campfire)
 4. Begin hunting and gathering with primitive tools
 
 ## Core Features
 
-- [Wild Plants & Herbs](./Foraging/Wild-Plants.md) with medicinal effects
-- [Primitive Tools](./Tools/Primitive-Tools.md) made from bone, flint and wood
-- [Early Shelter](./Shelter/Early-Shelter.md) options for survival
-- [Hunting](./Hunting-Fishing/Hunting.md) and [Fishing](./Hunting-Fishing/Fishing.md) mechanics
-- [Crafting](./Crafting/Crafting-Overview.md) systems focused on realistic progression
+- [Wild Plants & Herbs](Wild-Plants) with medicinal effects
+- [Primitive Tools](Primitive-Tools) made from bone, flint and wood
+- [Early Shelter](Early-Shelter) options for survival
+- [Hunting](Hunting) and [Fishing](Fishing) mechanics
+- [Crafting](Crafting-Overview) systems focused on realistic progression
 
 ## Wiki Navigation
 
-- [Blocks & Stations](./Stations/Stations-Overview.md)
-- [Tools & Weapons](./Tools/Tools-Overview.md)
-- [Wild Plants & Food](./Foraging/Wild-Plants.md)
-- [Animals](./Animals/Animals-Overview.md)
-- [Advancements](./Progression/Advancements.md)
-- [Crafting Recipes](./Crafting/Recipes.md)
+- [Blocks & Stations](Stations-Overview)
+- [Tools & Weapons](Tools-Overview)
+- [Wild Plants & Food](Wild-Plants)
+- [Animals](Animals-Overview)
+- [Advancements](Advancements)
+- [Crafting Recipes](Recipes)

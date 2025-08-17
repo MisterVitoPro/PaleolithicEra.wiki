@@ -1,6 +1,6 @@
 # Bone Knife
 
-![Bone Knife](../images/bone_knife.png)
+![Bone Knife](https://github.com/MisterVitoPro/PaleolithicEra/blob/main/src/main/resources/assets/paleolithic-era/textures/item/bone_knife.png?raw=true)
 
 The Bone Knife is one of the most basic tools in the Paleolithic Era mod, serving as an early-game cutting implement before better materials are available.
 

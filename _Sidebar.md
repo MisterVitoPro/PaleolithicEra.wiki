@@ -1,37 +1,37 @@
 ## Paleolithic Era Wiki
 
-* [Home](./Home.md)
+* [Home](Home)
 
 ### Getting Started
-* [Early Shelter](./Shelter/Early-Shelter.md)
-* [Crafting Overview](./Crafting/Crafting-Overview.md)
-* [Recipes](./Crafting/Recipes.md)
+* [Early Shelter](Early-Shelter)
+* [Crafting Overview](Crafting-Overview)
+* [Recipes](Recipes)
 
 ### Blocks & Stations
-* [Stations Overview](./Stations/Stations-Overview.md)
-* [Knapping Station](./Stations/Knapping-Station.md)
-* [Crude Campfire](./Stations/Crude-Campfire.md)
-* [Crude Bed](./Stations/Crude-Bed.md)
-* [Hide Dryer](./Stations/Hide-Dryer.md)
+* [Stations Overview](Stations-Overview)
+* [Knapping Station](Knapping-Station)
+* [Crude Campfire](Crude-Campfire)
+* [Crude Bed](Crude-Bed)
+* [Hide Dryer](Hide-Dryer)
 
 ### Tools & Weapons
-* [Tools Overview](./Tools/Tools-Overview.md)
-* [Bone Knife](./Tools/Bone-Knife.md)
-* [Flint Knife](./Tools/Flint-Knife.md)
-* [Flint Axe](./Tools/Flint-Axe.md)
-* [Wooden Spear](./Tools/Wooden-Spear.md)
-* [Bone Spear](./Tools/Bone-Spear.md)
-* [Fire Drill](./Tools/Fire-Drill.md)
-* [Wooden Harpoon](./Tools/Wooden-Harpoon.md)
+* [Tools Overview](Tools-Overview)
+* [Bone Knife](Bone-Knife)
+* [Flint Knife](Flint-Knife)
+* [Flint Axe](Flint-Axe)
+* [Wooden Spear](Wooden-Spear)
+* [Bone Spear](Bone-Spear)
+* [Fire Drill](Fire-Drill)
+* [Wooden Harpoon](Wooden-Harpoon)
 
 ### Foraging & Hunting
-* [Wild Plants](./Foraging/Wild-Plants.md)
-* [Hunting](./Hunting-Fishing/Hunting.md)
-* [Fishing](./Hunting-Fishing/Fishing.md)
+* [Wild Plants](Wild-Plants)
+* [Hunting](Hunting)
+* [Fishing](Fishing)
 
 ### Animals
-* [Animals Overview](./Animals/Animals-Overview.md)
-* [Boar](./Animals/Boar.md)
+* [Animals Overview](Animals-Overview)
+* [Boar](Boar)
 
 ### Progression
-* [Advancements](./Progression/Advancements.md)
+* [Advancements](Advancements)
