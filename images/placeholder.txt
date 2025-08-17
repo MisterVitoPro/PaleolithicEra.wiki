@@ -1,0 +1,2 @@
+This directory will contain images for the wiki.
+Images should be added directly through the GitHub interface when available.
